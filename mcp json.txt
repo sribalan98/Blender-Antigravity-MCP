@@ -1,0 +1,7 @@
+"blender": {
+  "command": "F:\\Development\\Finished Projects\\blender mcp\\BlenderMCPManager.exe",
+  "args": [
+    "--server"
+  ],
+  "description": "Full Blender control via MCP — Standalone zero-dependency bridge."
+},
